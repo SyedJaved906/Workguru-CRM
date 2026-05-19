@@ -1,0 +1,8 @@
+{
+  "name": "WorkGuru CRM",
+  "description": "A modern CRM for service businesses to manage clients, jobs, quotes, and payments. Powered by Gemini for intelligent insights.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": []
+}
